@@ -1,0 +1,55 @@
+{
+  "candidates": {
+    "flash": {
+      "candidate": "flash",
+      "channels": 1,
+      "description": "Current low-latency ElevenLabs baseline.",
+      "display_name": "Flash",
+      "duration_seconds": 29.999,
+      "input_text": "You are not broken, and this week does not need a dramatic reinvention. Take one breath, slow your pace, and stop measuring yourself against the gap between where you are and where you think you should be. Start by choosing one meaningful action you can complete today, then let that win rebuild certainty. Focus on momentum, not punishment. Keep your language direct, grounded, and warm, as if you are helping someone regain their footing without shame.",
+      "sample_rate": 22050,
+      "saved_audio_path": "/home/brian/brian-work-next/workspace/reports/tts-direct-review/2026-05-12-elevenlabs-tone-tags/steady-reset/audio/flash.wav",
+      "tts_model": "eleven_flash_v2_5"
+    },
+    "ttd_plain": {
+      "candidate": "ttd_plain",
+      "channels": 1,
+      "description": "TTD conversational render without audio tags.",
+      "display_name": "TTD Plain",
+      "duration_seconds": 29.659,
+      "input_text": "You are not broken, and this week does not need a dramatic reinvention. Take one breath, slow your pace, and stop measuring yourself against the gap between where you are and where you think you should be. Start by choosing one meaningful action you can complete today, then let that win rebuild certainty. Focus on momentum, not punishment. Keep your language direct, grounded, and warm, as if you are helping someone regain their footing without shame.",
+      "sample_rate": 22050,
+      "saved_audio_path": "/home/brian/brian-work-next/workspace/reports/tts-direct-review/2026-05-12-elevenlabs-tone-tags/steady-reset/audio/ttd_plain.wav",
+      "tts_model": "eleven_v3_conversational"
+    },
+    "ttd_tagged": {
+      "candidate": "ttd_tagged",
+      "channels": 1,
+      "description": "TTD conversational render with visible Eleven v3 audio tags.",
+      "display_name": "TTD Tagged",
+      "duration_seconds": 33.316,
+      "input_text": "[warmly] You are not broken, and this week does not need a dramatic reinvention. [steady, reassuring] Take one breath, slow your pace, and stop measuring yourself against the gap between where you are and where you think you should be. [gently] Start by choosing one meaningful action you can complete today, then let that win rebuild certainty. [calm emphasis] Focus on momentum, not punishment. [soft encouragement] Keep your language direct, grounded, and warm, as if you are helping someone regain their footing without shame.",
+      "sample_rate": 22050,
+      "saved_audio_path": "/home/brian/brian-work-next/workspace/reports/tts-direct-review/2026-05-12-elevenlabs-tone-tags/steady-reset/audio/ttd_tagged.wav",
+      "tts_model": "eleven_v3_conversational"
+    },
+    "turbo": {
+      "candidate": "turbo",
+      "channels": 1,
+      "description": "Higher-fidelity ElevenLabs turbo baseline.",
+      "display_name": "Turbo",
+      "duration_seconds": 27.491,
+      "input_text": "You are not broken, and this week does not need a dramatic reinvention. Take one breath, slow your pace, and stop measuring yourself against the gap between where you are and where you think you should be. Start by choosing one meaningful action you can complete today, then let that win rebuild certainty. Focus on momentum, not punishment. Keep your language direct, grounded, and warm, as if you are helping someone regain their footing without shame.",
+      "sample_rate": 22050,
+      "saved_audio_path": "/home/brian/brian-work-next/workspace/reports/tts-direct-review/2026-05-12-elevenlabs-tone-tags/steady-reset/audio/turbo.wav",
+      "tts_model": "eleven_turbo_v2_5"
+    }
+  },
+  "packet_name": "elevenlabs-tone-tag-review",
+  "prompt": {
+    "plain_text": "You are not broken, and this week does not need a dramatic reinvention. Take one breath, slow your pace, and stop measuring yourself against the gap between where you are and where you think you should be. Start by choosing one meaningful action you can complete today, then let that win rebuild certainty. Focus on momentum, not punishment. Keep your language direct, grounded, and warm, as if you are helping someone regain their footing without shame.",
+    "slug": "steady-reset",
+    "tagged_text": "[warmly] You are not broken, and this week does not need a dramatic reinvention. [steady, reassuring] Take one breath, slow your pace, and stop measuring yourself against the gap between where you are and where you think you should be. [gently] Start by choosing one meaningful action you can complete today, then let that win rebuild certainty. [calm emphasis] Focus on momentum, not punishment. [soft encouragement] Keep your language direct, grounded, and warm, as if you are helping someone regain their footing without shame.",
+    "title": "Steady reset"
+  }
+}
